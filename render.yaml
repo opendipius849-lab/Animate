@@ -1,0 +1,19 @@
+# Exported from Render on 2026-11-28T20:53:17Z
+version: "1"
+projects:
+- name: My project
+  environments:
+  - name: Production
+    services:
+    - type: web
+      name: Animate
+      runtime: docker
+      repo: https://github.com/opendipius849-lab/Animate
+      plan: free
+      envVars:
+      - key: Pius
+        sync: false
+      region: virginia
+      dockerContext: .
+      dockerfilePath: ./Dockerfile
+      autoDeployTrigger: commit
